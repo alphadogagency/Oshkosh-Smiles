@@ -1,0 +1,167 @@
+---
+import '@fontsource-variable/montserrat';
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+const site = 'https://oshkoshsmiles.com';
+const forms = [
+  ['Adult Patient Information', 'Oshkosh%20Smiles%20-%20Adult%20Patient%20Information%20Form.pdf'],
+  ['Child Patient Information', 'Oshkosh%20Smiles%20-%20Child%20Patient%20Information%20Form.pdf'],
+  ['Patient Health History', 'Oshkosh%20Smiles%20-%20Patient%20Health%20History.pdf'],
+  ['Notice Of Privacy Practices', 'Notice%20of%20Privacy%20Practices.pdf']
+];
+const services = [
+  { name: 'Dental Implants', detail: 'Options for replacing missing teeth', slug: 'dental-implants' },
+  { name: 'Crowns & Bridges', detail: 'Restore strength and function', slug: 'dental-crowns' },
+  { name: 'Cosmetic Dentistry', detail: 'A smile that feels more like you', slug: 'cosmetic-dentistry' },
+  { name: 'Patient Comfort', detail: 'A thoughtful approach to your care', slug: 'patient-comfort' }
+];
+const schema = {
+  '@context': 'https://schema.org', '@type': 'Dentist', '@id': `${site}/#practice`,
+  name: 'Oshkosh Smiles', url: `${site}/`, telephone: '+1-920-233-6001', email: 'info@oshkoshsmiles.com',
+  address: { '@type': 'PostalAddress', streetAddress: '1218 Witzel Avenue', addressLocality: 'Oshkosh', addressRegion: 'WI', postalCode: '54902', addressCountry: 'US' },
+  openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday'], opens:'07:30', closes:'17:00' }],
+  description: 'Family dentistry and dentures in Oshkosh, Wisconsin. Open Monday through Thursday, 7:30 AM to 5 PM, and the first and third Friday of each month, 8 AM to noon.',
+  sameAs: ['https://www.facebook.com/OshkoshSmiles/', 'https://www.instagram.com/oshkosh_smiles/']
+};
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oshkosh Smiles | Family Dentistry & Dentures</title>
+    <meta name="description" content="Personal, compassionate family dentistry in Oshkosh, WI. Meet Dr. Leeman and Dr. Oppermann. Call (920) 233-6001 for family care, dentures and more." />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="canonical" href={`${site}/`} />
+    <meta name="theme-color" content="#37557c" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Oshkosh Smiles | A Personal Touch" />
+    <meta property="og:description" content="Family dentistry, dentures and care that puts you first. Meet your Oshkosh dentists." />
+    <meta property="og:image" content="https://homepage-preview.oshkosh-smiles-preview.pages.dev/assets/patient-smile.webp" />
+    <meta property="og:url" content="https://homepage-preview.oshkosh-smiles-preview.pages.dev/" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip To Content</a>
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <span>1218 Witzel Avenue · Oshkosh, Wisconsin</span>
+        <a href="sms:+19207171625"><Icon name="text" /> Prefer To Text? (920) 717-1625</a>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="Oshkosh Smiles home"><img src="/assets/logo.webp" width="800" height="196" alt="Oshkosh Smiles" /></a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#care">Our Care</a><a href="#dentists">Our Dentists</a><a href="#first-visit">New Patients</a><a href="#visit">Visit Us</a>
+        </nav>
+        <a class="button header-call" href="tel:+19202336001"><Icon name="phone" /> <span>(920) 233-6001</span></a>
+        <details class="mobile-menu">
+          <summary aria-label="Navigation menu"><Icon name="menu" /><span>Menu</span></summary>
+          <nav aria-label="Mobile navigation"><a href="#care">Our Care</a><a href="#dentists">Our Dentists</a><a href="#first-visit">New Patients</a><a href="#visit">Visit Us</a><a href="tel:+19202336001">Call (920) 233-6001</a><a href="sms:+19207171625">Text The Office</a></nav>
+        </details>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container">
+          <div class="hero-intro">
+            <h1 id="hero-title">Family Dentistry.<br /><span>A Personal Touch.</span></h1>
+            <div class="hero-copy">
+              <p>Family care and dentures with Dr. Paul Leeman and Dr. Alexa Oppermann. Personal, compassionate dentistry, right here in Oshkosh.</p>
+              <a class="button" href="tel:+19202336001"><Icon name="phone" /> Call (920) 233-6001</a>
+            </div>
+          </div>
+          <div class="hero-photo">
+            <picture><source media="(max-width: 600px)" srcset="/assets/patient-smile-mobile.webp" /><img src="/assets/patient-smile.webp" width="1800" height="1200" alt="A woman smiling comfortably in a dental chair" fetchpriority="high" /></picture>
+            <div class="welcome-note"><span class="welcome-dot" aria-hidden="true"></span><div><strong>New Patients Welcome.</strong><a href="#first-visit">Plan Your First Visit <Icon /></a></div></div>
+          </div>
+          <div class="hero-bottom"><p>Family Care <span aria-hidden="true">/</span> Dentures <span aria-hidden="true">/</span> Restorative Dentistry</p><a href="#care">Find Your Care <Icon /></a></div>
+        </div>
+      </section>
+
+      <section class="care-section section-space" id="care" aria-labelledby="care-title">
+        <div class="container">
+          <div class="section-intro" data-reveal="up"><h2 id="care-title">Care For Your Smile.</h2><p>Your needs change over time. We’re here to help you care for the smile you have—and explore what comes next.</p></div>
+          <div class="featured-care">
+            <article class="family-feature" data-reveal="left">
+              <h3>Family Dentistry</h3>
+              <p>Routine checkups, fillings and restorative treatment for healthy teeth and gums. We get to know you and help you plan for long-term oral health.</p>
+              <a class="text-link" href={`${site}/family-dentistry/`}>Explore Family Dentistry <Icon /></a>
+            </article>
+            <article class="dentures-feature" data-reveal="right">
+              <h3>Dentures That<br />Fit Your Life.</h3>
+              <p>Explore dentures and tooth replacement options shaped around your needs, comfort and smile. We’ll help you understand your choices.</p>
+              <a class="text-link" href={`${site}/dentures/`}>Explore Dentures <Icon /></a>
+            </article>
+          </div>
+          <div class="service-list" data-reveal="up">{services.map(service => <a class="service-row" href={`${site}/${service.slug}/`}><div><h3>{service.name}</h3><p>{service.detail}</p></div><span class="round-arrow"><Icon /></span></a>)}</div>
+          <a class="text-link all-services" href={`${site}/services/`}>View All Dental Services <Icon /></a>
+        </div>
+      </section>
+
+      <section class="dentists-section section-space" id="dentists" aria-labelledby="dentists-title">
+        <div class="container dentist-layout">
+          <div class="dentist-intro" data-reveal="left"><h2 id="dentists-title">Meet Your<br />Dentists.</h2><p>Meet Dr. Paul Leeman and Dr. Alexa Oppermann. They share a simple approach: listen closely, explain your options and treat you with compassion.</p><p>Whether you’re keeping up with regular visits or returning after some time away, there’s a place for you here.</p><a class="text-link" href={`${site}/about/`}>Get To Know Our Dentists <Icon /></a></div>
+          <div class="doctor-pair" data-reveal="right">
+            <article class="doctor doctor-leeman"><div class="doctor-image"><img src="/assets/dr-paul-leeman.webp" alt="Dr. Paul Leeman" width="512" height="512" loading="lazy" /></div><h3>Dr. Paul Leeman</h3><p>Personalized, comprehensive care.<br /> Part of Oshkosh Smiles since 2018.</p><a href={`${site}/about/`} aria-label="Read Dr. Paul Leeman’s biography">Meet Dr. Leeman <Icon /></a></article>
+            <article class="doctor doctor-oppermann"><div class="doctor-image"><img src="/assets/dr-alexa-oppermann.webp" alt="Dr. Alexa Oppermann" width="700" height="700" loading="lazy" /></div><h3>Dr. Alexa Oppermann</h3><p>A listening ear. Clear options.<br /> Care without judgment.</p><a href={`${site}/about/`} aria-label="Read Dr. Alexa Oppermann’s biography">Meet Dr. Oppermann <Icon /></a></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="first-visit-section" id="first-visit" aria-labelledby="first-visit-title">
+        <div class="container first-visit-panel" data-reveal="up">
+          <div class="first-visit-intro"><h2 id="first-visit-title">Your First Visit,<br />Made A Little Easier.</h2><p>We’ll start with a complete oral examination and any needed digital X-rays. Then we’ll talk through what we find and the care that makes sense for you.</p><a class="button" href={`${site}/new-patients/`}>What To Expect <Icon /></a></div>
+          <div class="patient-details">
+            <div class="insurance"><h3>Let’s Talk Insurance.</h3><p>We’re in network with Delta Dental, UnitedHealthcare and MetLife. Call us with questions about your plan—we’re happy to help.</p><div class="insurance-names"><span>Delta Dental</span><span>UnitedHealthcare</span><span>MetLife</span></div></div>
+            <details class="forms-details"><summary><span>Patient Forms</span><Icon name="plus" /></summary><div><p>Print and complete your forms before your appointment.</p><ul>{forms.map(([name, file]) => <li><a href={`${site}/docs/${file}`} target="_blank" rel="noopener noreferrer">{name}<span>PDF <Icon /></span></a></li>)}</ul></div></details>
+            <a class="patient-request" href={`${site}/contact/`}>Prefer To Request An Appointment Online? <Icon /></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="visit-section section-space" id="visit" aria-labelledby="visit-title">
+        <div class="container">
+          <div class="visit-top" data-reveal="up"><h2 id="visit-title">Visit Our<br />Oshkosh Office.</h2><div><p>Your Oshkosh dental home, welcoming neighbors from Winneconne, Omro and beyond.</p><a class="button" href="tel:+19202336001"><Icon name="phone" /> Call (920) 233-6001</a><a class="text-option" href="sms:+19207171625">Or Text (920) 717-1625</a></div></div>
+          <div class="visit-details">
+            <div class="location-photo" data-reveal="left"><img src="/assets/office-exterior.webp" alt="The brick exterior of the Oshkosh Smiles office" width="400" height="280" loading="lazy" /></div>
+            <div class="address-block"><Icon name="pin" /><h3>Find Us In Oshkosh.</h3><address>1218 Witzel Avenue<br />Oshkosh, WI 54902</address><a class="text-link" href="https://www.google.com/maps/dir/?api=1&destination=1218+Witzel+Avenue+Oshkosh+WI+54902" target="_blank" rel="noopener noreferrer">Get Directions <Icon /></a></div>
+            <div class="hours-block"><h3>Office Hours</h3><dl><div><dt>Monday–Thursday</dt><dd>7:30 AM–5 PM</dd></div><div><dt>First & Third Friday</dt><dd>8 AM–Noon</dd></div></dl><p>Friday visits are available on the first and third Friday of each month.</p></div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top"><a class="brand footer-brand" href="/" aria-label="Oshkosh Smiles home"><img src="/assets/logo.webp" alt="Oshkosh Smiles" width="800" height="196" loading="lazy" /></a><div class="footer-address"><address>1218 Witzel Avenue<br />Oshkosh, WI 54902</address><a href="tel:+19202336001">(920) 233-6001</a></div><a href="mailto:info@oshkoshsmiles.com">info@oshkoshsmiles.com</a></div>
+        <div class="footer-links"><nav aria-label="Footer navigation"><a href="#care">Our Care</a><a href="#dentists">Our Dentists</a><a href="#first-visit">New Patients</a><a href={`${site}/contact/`}>Contact</a></nav><div><a href="https://www.facebook.com/OshkoshSmiles/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/oshkosh_smiles/" target="_blank" rel="noopener noreferrer">Instagram</a></div></div>
+        <div class="footer-bottom"><p>© {new Date().getFullYear()} Oshkosh Smiles. All Rights Reserved.</p><a href={`${site}/docs/Notice%20of%20Privacy%20Practices.pdf`} target="_blank" rel="noopener noreferrer">Privacy Practices</a><p>Dental Marketing by <a href="https://alphadogdentalmarketing.com" target="_blank" rel="noopener noreferrer">Alpha Dog Dental</a></p></div>
+      </div>
+    </footer>
+    <nav class="mobile-contact" aria-label="Quick contact"><a href="tel:+19202336001"><Icon name="phone" /> Call The Office</a><a href="sms:+19207171625"><Icon name="text" /> Text Us</a></nav>
+    <script>
+      const menu = document.querySelector<HTMLDetailsElement>('.mobile-menu');
+      menu?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { menu.open = false; }));
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && menu?.open) { menu.open = false; menu.querySelector('summary')?.focus(); } });
+      document.addEventListener('click', e => { if (menu?.open && e.target instanceof Node && !menu.contains(e.target)) menu.open = false; });
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const revealGroups = Array.from(document.querySelectorAll<HTMLElement>('[data-reveal]'));
+      let observer: IntersectionObserver | undefined;
+      const show = (el: HTMLElement) => { el.classList.remove('reveal-pending'); observer?.unobserve(el); };
+      const showAll = () => { revealGroups.forEach(show); observer?.disconnect(); };
+      try {
+        if (!reduced.matches && 'IntersectionObserver' in window) {
+          observer = new IntersectionObserver(entries => { entries.forEach(entry => { if (entry.isIntersecting) show(entry.target as HTMLElement); }); }, { threshold: 0.08 });
+          revealGroups.forEach(el => { if (el.getBoundingClientRect().top > window.innerHeight + 40) { observer?.observe(el); el.classList.add('reveal-pending'); } });
+          reduced.addEventListener('change', event => { if (event.matches) showAll(); });
+          document.addEventListener('focusin', e => { if (e.target instanceof HTMLElement) { const group = e.target.closest<HTMLElement>('[data-reveal]'); if (group) show(group); } });
+          document.querySelectorAll<HTMLAnchorElement>('a[href^="#"]').forEach(link => link.addEventListener('click', () => { const target = document.getElementById(link.hash.slice(1)); target?.querySelectorAll<HTMLElement>('[data-reveal]').forEach(show); if (target?.matches('[data-reveal]')) show(target); }));
+          window.addEventListener('beforeprint', showAll);
+        }
+      } catch { showAll(); }
+    </script>
+  </body>
+</html>
