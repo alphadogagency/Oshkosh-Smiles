@@ -1,5 +1,6 @@
 ---
 import '@fontsource-variable/montserrat';
+import '@fontsource-variable/source-sans-3';
 import '../styles/global.css';
 import Icon from '../components/Icon.astro';
 const site = 'https://oshkoshsmiles.com';
@@ -33,7 +34,7 @@ const schema = {
     <meta name="description" content="Personal, compassionate family dentistry in Oshkosh, WI. Meet Dr. Leeman and Dr. Oppermann. Call (920) 233-6001 for family care, dentures and more." />
     <meta name="robots" content="noindex, nofollow" />
     <link rel="canonical" href={`${site}/`} />
-    <meta name="theme-color" content="#37557c" />
+    <meta name="theme-color" content="#1B2F4E" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Oshkosh Smiles | A Personal Touch" />
     <meta property="og:description" content="Family dentistry, dentures and care that puts you first. Meet your Oshkosh dentists." />
@@ -53,7 +54,7 @@ const schema = {
     </div>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="/" aria-label="Oshkosh Smiles home"><img src="/assets/logo.webp" width="800" height="196" alt="Oshkosh Smiles" /></a>
+        <a class="brand" href="/" aria-label="Oshkosh Smiles home"><img src="/assets/logo.webp" width="800" height="197" alt="Oshkosh Smiles" /></a>
         <nav class="desktop-nav" aria-label="Main navigation">
           <a href="#care">Our Care</a><a href="#dentists">Our Dentists</a><a href="#first-visit">New Patients</a><a href="#visit">Visit Us</a>
         </nav>
@@ -68,17 +69,20 @@ const schema = {
       <section class="hero" aria-labelledby="hero-title">
         <div class="container">
           <div class="hero-intro">
-            <h1 id="hero-title">Family Dentistry.<br /><span>A Personal Touch.</span></h1>
+            <h1 id="hero-title">Family Dentistry.<br />A Personal Touch.</h1>
             <div class="hero-copy">
-              <p>Family care and dentures with Dr. Paul Leeman and Dr. Alexa Oppermann. Personal, compassionate dentistry, right here in Oshkosh.</p>
+              <p>Family care and dentures with Dr.&nbsp;Paul&nbsp;Leeman and Dr.&nbsp;Alexa&nbsp;Oppermann. Personal, compassionate dentistry, right here in Oshkosh.</p>
               <a class="button" href="tel:+19202336001"><Icon name="phone" /> Call (920) 233-6001</a>
             </div>
           </div>
           <div class="hero-photo">
             <picture><source media="(max-width: 600px)" srcset="/assets/patient-smile-mobile.webp" /><img src="/assets/patient-smile.webp" width="1800" height="1200" alt="A woman smiling comfortably in a dental chair" fetchpriority="high" /></picture>
-            <div class="welcome-note"><span class="welcome-dot" aria-hidden="true"></span><div><strong>New Patients Welcome.</strong><a href="#first-visit">Plan Your First Visit <Icon /></a></div></div>
+            <a class="welcome-note" href="#first-visit">
+              <span><strong>New Patients Welcome.</strong>Plan Your First Visit</span>
+              <Icon />
+            </a>
           </div>
-          <div class="hero-bottom"><p>Family Care <span aria-hidden="true">/</span> Dentures <span aria-hidden="true">/</span> Restorative Dentistry</p><a href="#care">Find Your Care <Icon /></a></div>
+          <div class="hero-bottom"><p>Family Care <span aria-hidden="true"></span> Dentures <span aria-hidden="true"></span> Restorative Dentistry</p><a href="#care">Find Your Care <Icon /></a></div>
         </div>
       </section>
 
@@ -92,12 +96,12 @@ const schema = {
               <a class="text-link" href={`${site}/family-dentistry/`}>Explore Family Dentistry <Icon /></a>
             </article>
             <article class="dentures-feature" data-reveal="right">
-              <h3>Dentures That<br />Fit Your Life.</h3>
+              <h3>Dentures That Fit Your Life.</h3>
               <p>Explore dentures and tooth replacement options shaped around your needs, comfort and smile. We’ll help you understand your choices.</p>
               <a class="text-link" href={`${site}/dentures/`}>Explore Dentures <Icon /></a>
             </article>
           </div>
-          <div class="service-list" data-reveal="up">{services.map(service => <a class="service-row" href={`${site}/${service.slug}/`}><div><h3>{service.name}</h3><p>{service.detail}</p></div><span class="round-arrow"><Icon /></span></a>)}</div>
+          <div class="service-list" data-reveal="up">{services.map(service => <a class="service-row" href={`${site}/${service.slug}/`}><div><h3>{service.name}</h3><p>{service.detail}</p></div><Icon /></a>)}</div>
           <a class="text-link all-services" href={`${site}/services/`}>View All Dental Services <Icon /></a>
         </div>
       </section>
@@ -116,7 +120,7 @@ const schema = {
         <div class="container first-visit-panel" data-reveal="up">
           <div class="first-visit-intro"><h2 id="first-visit-title">Your First Visit,<br />Made A Little Easier.</h2><p>We’ll start with a complete oral examination and any needed digital X-rays. Then we’ll talk through what we find and the care that makes sense for you.</p><a class="button" href={`${site}/new-patients/`}>What To Expect <Icon /></a></div>
           <div class="patient-details">
-            <div class="insurance"><h3>Let’s Talk Insurance.</h3><p>We’re in network with Delta Dental, UnitedHealthcare and MetLife. Call us with questions about your plan—we’re happy to help.</p><div class="insurance-names"><span>Delta Dental</span><span>UnitedHealthcare</span><span>MetLife</span></div></div>
+            <div class="insurance"><h3>Let’s Talk Insurance.</h3><p>We’re in network with Delta Dental, UnitedHealthcare and MetLife. Call us with questions about your plan—we’re happy to help.</p></div>
             <details class="forms-details"><summary><span>Patient Forms</span><Icon name="plus" /></summary><div><p>Print and complete your forms before your appointment.</p><ul>{forms.map(([name, file]) => <li><a href={`${site}/docs/${file}`} target="_blank" rel="noopener noreferrer">{name}<span>PDF <Icon /></span></a></li>)}</ul></div></details>
             <a class="patient-request" href={`${site}/contact/`}>Prefer To Request An Appointment Online? <Icon /></a>
           </div>
@@ -136,12 +140,12 @@ const schema = {
     </main>
     <footer class="site-footer">
       <div class="container">
-        <div class="footer-top"><a class="brand footer-brand" href="/" aria-label="Oshkosh Smiles home"><img src="/assets/logo.webp" alt="Oshkosh Smiles" width="800" height="196" loading="lazy" /></a><div class="footer-address"><address>1218 Witzel Avenue<br />Oshkosh, WI 54902</address><a href="tel:+19202336001">(920) 233-6001</a></div><a href="mailto:info@oshkoshsmiles.com">info@oshkoshsmiles.com</a></div>
+        <div class="footer-top"><a class="brand footer-brand" href="/" aria-label="Oshkosh Smiles home"><img src="/assets/logo.webp" alt="Oshkosh Smiles" width="800" height="197" loading="lazy" /></a><div class="footer-address"><address>1218 Witzel Avenue<br />Oshkosh, WI 54902</address><a href="tel:+19202336001">(920) 233-6001</a></div><a href="mailto:info@oshkoshsmiles.com">info@oshkoshsmiles.com</a></div>
         <div class="footer-links"><nav aria-label="Footer navigation"><a href="#care">Our Care</a><a href="#dentists">Our Dentists</a><a href="#first-visit">New Patients</a><a href={`${site}/contact/`}>Contact</a></nav><div><a href="https://www.facebook.com/OshkoshSmiles/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/oshkosh_smiles/" target="_blank" rel="noopener noreferrer">Instagram</a></div></div>
         <div class="footer-bottom"><p>© {new Date().getFullYear()} Oshkosh Smiles. All Rights Reserved.</p><a href={`${site}/docs/Notice%20of%20Privacy%20Practices.pdf`} target="_blank" rel="noopener noreferrer">Privacy Practices</a><p>Dental Marketing by <a href="https://alphadogdentalmarketing.com" target="_blank" rel="noopener noreferrer">Alpha Dog Dental</a></p></div>
       </div>
     </footer>
-    <nav class="mobile-contact" aria-label="Quick contact"><a href="tel:+19202336001"><Icon name="phone" /> Call The Office</a><a href="sms:+19207171625"><Icon name="text" /> Text Us</a></nav>
+    <nav class="mobile-contact" aria-label="Quick contact"><a href="tel:+19202336001"><Icon name="phone" /> Call (920) 233-6001</a><a href="sms:+19207171625"><Icon name="text" /> Text Us</a></nav>
     <script>
       const menu = document.querySelector<HTMLDetailsElement>('.mobile-menu');
       menu?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { menu.open = false; }));
