@@ -3,43 +3,46 @@ import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import JotformEmbed from '../components/JotformEmbed.astro';
 import Icon from '../components/Icon.astro';
-import { phone, text, email, googleProfile, jotform } from '../data/site';
+import { phone, text, email, googleProfile, directions, jotform } from '../data/site';
 const crumbs: [string, string][] = [['Contact', '/contact/']];
 const description = 'There are many ways to communicate with our office at Oshkosh Smiles. Please choose the method most convenient to you. Phone (920) 233-6001. E-mail info@oshkoshsmiles.com. Address 1218 Witzel Avenue, Oshkosh, WI 54902.';
 ---
 <Base title="Contact | Oshkosh Smiles" description={description} path="/contact/" ogImage="/assets/office-exterior.webp" breadcrumbs={crumbs}>
   <PageHero title="Contact" breadcrumbs={crumbs} />
-  <section class="section-space" aria-labelledby="contact-info-title">
-    <div class="container">
-      <div class="contact-top">
-        <div>
-          <h2 id="contact-info-title">Contact Information</h2>
-          <p class="lead">There are many ways to communicate with our office at Oshkosh Smiles. Please choose the method most convenient to you.</p>
-        </div>
-        <div class="contact-photo" data-reveal="right"><img src="/assets/office-exterior.webp" alt="The brick exterior of the Oshkosh Smiles office" width="400" height="280" /></div>
-      </div>
-      <ul class="contact-methods">
-        <li><Icon name="phone" /><h3>Phone</h3><a href={phone.href}>{phone.label}</a></li>
-        <li><Icon name="text" /><h3>Text</h3><a href={text.href}>{text.label}</a></li>
-        <li><Icon name="mail" /><h3>E-mail</h3><a href={`mailto:${email}`}>{email}</a></li>
-        <li><Icon name="pin" /><h3>Address</h3><a href={googleProfile} target="_blank" rel="noopener noreferrer"><address>1218 Witzel Avenue<br />Oshkosh, WI, 54902</address></a></li>
-      </ul>
-    </div>
-  </section>
-  <section class="message-section" aria-labelledby="message-title">
-    <div class="container message-panel">
-      <div class="message-intro">
-        <h2 id="message-title">Send Us A Message</h2>
-        <p>How can we help you?</p>
-        <div class="hours-block">
+  <section class="section-space contact-section" aria-labelledby="contact-info-title">
+    <div class="container contact-layout">
+      <div class="contact-info">
+        <h2 id="contact-info-title">Contact Information</h2>
+        <p class="lead">There are many ways to communicate with our office at Oshkosh Smiles. Please choose the method most convenient to you.</p>
+        <ul class="contact-rows">
+          <li><a href={phone.href}><Icon name="phone" /><span><strong>Phone</strong>{phone.label}</span><Icon /></a></li>
+          <li><a href={text.href}><Icon name="text" /><span><strong>Text</strong>{text.label}</span><Icon /></a></li>
+          <li><a href={`mailto:${email}`}><Icon name="mail" /><span><strong>E-mail</strong>{email}</span><Icon /></a></li>
+          <li><a href={googleProfile} target="_blank" rel="noopener noreferrer"><Icon name="pin" /><span><strong>Address</strong>1218 Witzel Avenue, Oshkosh, WI, 54902</span><Icon /></a></li>
+        </ul>
+        <div class="hours-block contact-hours">
           <h3>Office Hours</h3>
           <dl><div><dt>Monday–Thursday</dt><dd>7:30 AM–5 PM</dd></div><div><dt>First &amp; Third Friday</dt><dd>8 AM–Noon</dd></div></dl>
         </div>
       </div>
-      <JotformEmbed form={jotform.contact} />
+      <div class="contact-form-panel" data-reveal="right">
+        <h2 id="message-title">Send Us A Message</h2>
+        <p>How can we help you?</p>
+        <JotformEmbed form={jotform.contact} />
+      </div>
     </div>
   </section>
-  <section class="section-space map-section" aria-label="Map">
-    <div class="container"><div class="map-frame" data-reveal="up"><iframe title="Map to Oshkosh Smiles, 1218 Witzel Avenue, Oshkosh" src="https://maps.google.com/maps?q=1218%20Witzel%20Ave%20%235659%2C%20Oshkosh%2C%20WI%2054902&t=m&z=10&output=embed&iwloc=near" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div>
+  <section class="location-section" aria-labelledby="location-title">
+    <div class="container location-layout">
+      <div class="map-frame" data-reveal="left"><iframe title="Map to Oshkosh Smiles, 1218 Witzel Avenue, Oshkosh" src="https://maps.google.com/maps?q=1218%20Witzel%20Ave%20%235659%2C%20Oshkosh%2C%20WI%2054902&t=m&z=10&output=embed&iwloc=near" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <div class="location-card" data-reveal="right">
+        <img src="/assets/office-exterior.webp" alt="The brick exterior of the Oshkosh Smiles office" width="400" height="280" loading="lazy" />
+        <div>
+          <h2 id="location-title">Find Us In Oshkosh.</h2>
+          <address>1218 Witzel Avenue<br />Oshkosh, WI 54902</address>
+          <a class="text-link" href={directions} target="_blank" rel="noopener noreferrer">Get Directions <Icon /></a>
+        </div>
+      </div>
+    </div>
   </section>
 </Base>
