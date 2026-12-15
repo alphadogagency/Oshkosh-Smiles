@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+---
+<Base title="404 | Oshkosh Smiles" path="/404/">
+  <PageHero title="Something Went Wrong!" />
+  <section class="section-space">
+    <div class="container prose">
+      <p class="lead">The page you are looking for doesn’t exist.</p>
+      <p><a class="button" href="/">Homepage <Icon /></a></p>
+    </div>
+  </section>
+</Base>

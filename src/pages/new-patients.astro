@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import CtaBand from '../components/CtaBand.astro';
+import Video from '../components/Video.astro';
+import Icon from '../components/Icon.astro';
+import { phone } from '../data/site';
+const crumbs: [string, string][] = [['New Patients', '/new-patients/']];
+const description = 'Your initial dental evaluation with Dr. Leeman or Dr. Oppermann will consist of a complete oral examination and any necessary digital X-rays to determine the current health of your mouth. We will then offer you any treatment options that may be warranted.';
+const forms = [
+  ['Adult Patient Information Form', '/docs/Oshkosh%20Smiles%20-%20Adult%20Patient%20Information%20Form.pdf'],
+  ['Child Patient Information', '/docs/Oshkosh%20Smiles%20-%20Child%20Patient%20Information%20Form.pdf'],
+  ['Patient Health History Form', '/docs/Oshkosh%20Smiles%20-%20Patient%20Health%20History.pdf'],
+  ['Notice of Privacy Practices', '/docs/Notice%20of%20Privacy%20Practices.pdf']
+];
+---
+<Base title="New Patients | Oshkosh Smiles" description={description} path="/new-patients/" breadcrumbs={crumbs}>
+  <PageHero title="New Patients" breadcrumbs={crumbs}>
+    <nav class="jump-links" aria-label="On this page"><a href="#first-visit">Your First Visit</a><a href="#download-forms">Download Forms</a><a href="#financing-insurance">Financing &amp; Insurance</a></nav>
+  </PageHero>
+  <section class="section-space" id="first-visit" aria-labelledby="first-visit-title">
+    <div class="container split-intro">
+      <h2 id="first-visit-title">Your First Visit</h2>
+      <div class="prose">
+        <p>Your initial dental evaluation with Dr. Leeman or Dr. Oppermann will consist of a complete oral examination and any necessary digital X-rays to determine the current health of your mouth. We will then offer you any treatment options that may be warranted.</p>
+        <h3>Our Approach</h3>
+        <p>If your situation is more complicated, the doctor may request that we take digital photos and study models to help with our diagnosis and plan of treatment. We may ask that you return for a separate consultation visit with the doctor to review findings and discuss your options.</p>
+        <p>If your needs are routine, a plan can be attained immediately.</p>
+        <p>If possible, please provide our dental care team with the following information before your first appointment:</p>
+        <ul>
+          <li>Your dental X-rays (within last five years)</li>
+          <li>A completed new patient form with office and health information. A list of medications you are presently taking is helpful. These forms can be found and printed <a href="/download-forms/">here</a>.</li>
+          <li>If you have medical or dental insurance, bring your current ID card. This will save time and allow us to help you process any claims.</li>
+          <li>Please alert the office if you need to take a dental pre-medication of antibiotic or anti-anxiety medications.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="forms-band" id="download-forms" aria-labelledby="forms-title">
+    <div class="container forms-panel" data-reveal="up">
+      <h2 id="forms-title">Download Forms</h2>
+      <ul class="download-list">{forms.map(([name, href]) => <li><a href={href} target="_blank" rel="noopener noreferrer">{name}<span>PDF <Icon name="download" /></span></a></li>)}</ul>
+    </div>
+  </section>
+  <section class="section-space" id="financing-insurance" aria-labelledby="financing-title">
+    <div class="container split-intro">
+      <h2 id="financing-title">Financing &amp; Insurance</h2>
+      <div class="prose">
+        <p>For treatments not covered by insurance, we accept cash, check, credit or debit card at the time of service. When payment of the entire amount is made the same day as service, a 5% discount will be issued. This includes the use of MasterCard or Visa.</p>
+        <div data-reveal="up"><Video id="6r_wKAV30VY" title="Oshkosh Smiles dental payment options" /></div>
+        <h3>CareCredit Financing</h3>
+        <p>If you need payment plan options, we offer CareCredit financing as a convenience to you. For more information on dental financing through CareCredit, click the button below.</p>
+        <p><a class="button" href="http://www.carecredit.com/doctor-locator/General-Dentistry-in-OSHKOSH-WI-54902/Hanneman-Dustrude-Dental/" target="_blank" rel="noopener noreferrer">Learn More about CareCredit <Icon /></a></p>
+        <h3>Dental Insurance</h3>
+        <p>Dental insurance has been helping people with their dental needs for many years. If you have dental insurance, our staff will file your claims for you electronically. We will estimate any deductibles or co-payments that you are responsible for and ask for payment of those at the time of service.</p>
+        <p>Unfortunately, if you have many complicated dental needs, your insurance won’t cover everything. However, the good news is, it will still help!</p>
+        <p>Many insurance plans will have lists of dental providers. However, by no means does that mean that you can only receive care and ultimately insurance reimbursement for that care, from the dentists on “the list”. Most dental plans have provisions for “out of network” reimbursement that are many times similar to “in network”. You’ll find that dental insurance plans are usually quite different from medical insurance plans. Please call our office at <a href={phone.href}>(920) 233-6001</a> for help in navigating the sometimes confusing waters of dental insurance. WE ARE HAPPY TO HELP!</p>
+      </div>
+    </div>
+  </section>
+  <CtaBand />
+</Base>

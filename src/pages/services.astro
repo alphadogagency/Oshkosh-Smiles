@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import CtaBand from '../components/CtaBand.astro';
+import ServiceCards from '../components/ServiceCards.astro';
+import hubs from '../data/hubs.json';
+const order = ['family-dentistry', 'cosmetic-dentistry', 'patient-comfort'] as const;
+const crumbs: [string, string][] = [['Services', '/services/']];
+const description = 'At Oshkosh Smiles in Oshkosh, our goal is to provide dental services of the highest quality. When you visit us, you’ll be treated as an individual with the ultimate goal of long term dental health and an attractive smile.';
+---
+<Base title="Services | Oshkosh Smiles" description={description} path="/services/" ogImage="/assets/site/dental-fillings.webp" breadcrumbs={crumbs}>
+  <PageHero title="Services" breadcrumbs={crumbs}>
+    <nav class="jump-links" aria-label="Service categories">{order.map(key => <a href={`#${key}`}>{hubs[key].h1}</a>)}</nav>
+  </PageHero>
+  {order.map((key, i) => (
+    <section class:list={['section-space', 'hub-section', { 'tone-mist': i === 1 }]} id={key} aria-labelledby={`${key}-title`}>
+      <div class="container">
+        <div class="hub-intro" data-reveal="up">
+          <h2 id={`${key}-title`}>{hubs[key].h1}</h2>
+          <div class="prose" set:html={hubs[key].intro} />
+        </div>
+        <ServiceCards cards={hubs[key].cards} />
+      </div>
+    </section>
+  ))}
+  <CtaBand />
+</Base>

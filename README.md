@@ -1,6 +1,6 @@
 # Oshkosh Smiles
 
-Astro homepage preview for internal review.
+Astro site preview for internal review: homepage, services, patient information and contact pages.
 
 ## Development
 

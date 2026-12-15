@@ -1,0 +1,114 @@
+[
+ {
+  "before": "/assets/site/dental-bonding-before.webp",
+  "beforeAlt": "Dental Bonding Before",
+  "after": "/assets/site/dental-bonding-after.webp",
+  "afterAlt": "Dental Bonding After",
+  "title": "Dental Bonding",
+  "note": ""
+ },
+ {
+  "before": "/assets/site/restoration-before.webp",
+  "beforeAlt": "Restoration Before",
+  "after": "/assets/site/restoration-after.webp",
+  "afterAlt": "restoration-after",
+  "title": "Restoration",
+  "note": ""
+ },
+ {
+  "before": "/assets/site/spacing-and-misalignment-before.webp",
+  "beforeAlt": "Spacing/Misalignment Before",
+  "after": "/assets/site/spacing-and-misalignment-after.webp",
+  "afterAlt": "spacing-and-misalignment-after",
+  "title": "Restoration - Spacing/Misalignment",
+  "note": "Upper and Lower Restoration with Crowns"
+ },
+ {
+  "before": "/assets/site/restoring-missing-teeth-before.webp",
+  "beforeAlt": "Restoring Missing Teeth Before",
+  "after": "/assets/site/restoring-missing-teeth-after.webp",
+  "afterAlt": "restoring-missing-teeth-after",
+  "title": "Restoring Missing Teeth",
+  "note": "Congenitally Missing Teeth Restored with Implants and Crowns"
+ },
+ {
+  "before": "/assets/site/decaying-teeth-before.webp",
+  "beforeAlt": "Decaying Teeth Before",
+  "after": "/assets/site/decaying-teeth-after.webp",
+  "afterAlt": "decaying-teeth-after",
+  "title": "Decaying Teeth",
+  "note": "Restoration of Decayed Teeth with Crowns"
+ },
+ {
+  "before": "/assets/site/space-between-teeth-before.webp",
+  "beforeAlt": "Space Between Teeth Before",
+  "after": "/assets/site/space-between-teeth-after.webp",
+  "afterAlt": "space-between-teeth-after",
+  "title": "Space Between Teeth",
+  "note": "Closing Spaces and Improving Discolored Teeth with Upper Crowns and Lower Veneers"
+ },
+ {
+  "before": "/assets/site/severely-worn-teeth-before.webp",
+  "beforeAlt": "Severely Worn Teeth Before",
+  "after": "/assets/site/severely-worn-teeth-after.webp",
+  "afterAlt": "severely-worn-teeth-after",
+  "title": "Severely Worn Teeth",
+  "note": "Restoration of Severely Worn Teeth with Orthodontics and Crowns"
+ },
+ {
+  "before": "/assets/site/misaligned-teeth-fixed-with-crowns-before.webp",
+  "beforeAlt": "Misaligned Teeth Fixed with Crowns Before",
+  "after": "/assets/site/misaligned-teeth-fixed-with-crowns-after.webp",
+  "afterAlt": "misaligned-teeth-fixed-with-crowns-after",
+  "title": "Crowns for Misaligned Teeth",
+  "note": "Misaligned Teeth Fixed with Lower Implant Crowns"
+ },
+ {
+  "before": "/assets/site/chipped-teeth-before.webp",
+  "beforeAlt": "chipped-teeth-before",
+  "after": "/assets/site/chipped-teeth-after.webp",
+  "afterAlt": "Chipped Teeth After",
+  "title": "Chipped Teeth",
+  "note": "Restoration of Chipped Teeth with Bonding and Contouring"
+ },
+ {
+  "before": "/assets/site/front-teeth-lost-due-to-trauma-before.webp",
+  "beforeAlt": "Front Teeth Lost Due to Trauma Before",
+  "after": "/assets/site/front-teeth-lost-due-to-trauma-after.webp",
+  "afterAlt": "Front Teeth Lost Due to Trauma After",
+  "title": "Front Teeth Lost Due to Trauma",
+  "note": "Front Teeth Lost Due to Trauma – Restoration with Implants and Porcelain Bridge"
+ },
+ {
+  "before": "/assets/site/stained-and-decaying-teeth-before.webp",
+  "beforeAlt": "Stained and Decaying Teeth Before",
+  "after": "/assets/site/stained-and-decaying-teeth-after.webp",
+  "afterAlt": "Stained and Decaying Teeth After",
+  "title": "Stained and Decaying Teeth",
+  "note": "Stained and Decaying Teeth Treated on This Patient with Porcelain Veneers"
+ },
+ {
+  "before": "/assets/site/undersized-lateral-incisors-before.webp",
+  "beforeAlt": "Undersized Lateral Incisors Before",
+  "after": "/assets/site/undersized-lateral-incisors-after.webp",
+  "afterAlt": "Undersized Lateral Incisors After",
+  "title": "Undersized Lateral Incisors",
+  "note": "What a Difference Microabrasion and Porcelain Veneers Made for Her!"
+ },
+ {
+  "before": "/assets/site/extremely-worn-teeth-before.webp",
+  "beforeAlt": "Extremely Worn Teeth Before",
+  "after": "/assets/site/extremely-worn-teeth-after.webp",
+  "afterAlt": "extremely-worn-teeth-after",
+  "title": "Extremely Worn Teeth",
+  "note": "Restoration of Severely Worn Teeth with Orthodontics and Crowns"
+ },
+ {
+  "before": "/assets/site/missing-and-misaligned-teeth-before.webp",
+  "beforeAlt": "Missing and Misaligned Teeth Before",
+  "after": "/assets/site/missing-and-misaligned-teeth-after.webp",
+  "afterAlt": "Missing and Misaligned Teeth After",
+  "title": "Missing and Misaligned Teeth",
+  "note": "Correcting Misaligned Teeth and Restoring Smile with Orthodontics, Implants, and Crowns"
+ }
+]

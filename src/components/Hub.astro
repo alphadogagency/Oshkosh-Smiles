@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from './PageHero.astro';
+import CtaBand from './CtaBand.astro';
+import ServiceCards from './ServiceCards.astro';
+import hubs from '../data/hubs.json';
+interface Props { slug: 'family-dentistry' | 'cosmetic-dentistry' | 'patient-comfort'; }
+const { slug } = Astro.props;
+const hub = hubs[slug];
+const crumbs: [string, string][] = [['Services', '/services/'], [hub.h1, `/${slug}/`]];
+---
+<Base title={hub.title} description={hub.description} path={`/${slug}/`} ogImage={hub.cards[0].src} breadcrumbs={crumbs}>
+  <PageHero title={hub.h1} breadcrumbs={crumbs} />
+  <section class="section-space hub-section">
+    <div class="container">
+      <div class="hub-intro">
+        <h2>{hub.h1}</h2>
+        <div class="prose" set:html={hub.intro} />
+      </div>
+      <ServiceCards cards={hub.cards} />
+    </div>
+  </section>
+  <CtaBand />
+</Base>

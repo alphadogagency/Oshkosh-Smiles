@@ -1,0 +1,15 @@
+---
+import Icon from './Icon.astro';
+interface Props { cards: { slug: string; label: string; src: string; alt: string }[]; heading?: 'h2' | 'h3'; }
+const { cards, heading: Heading = 'h3' } = Astro.props;
+---
+<ul class="service-cards">
+  {cards.map((card, i) => (
+    <li data-reveal="up" style={`transition-delay:${(i % 3) * 80}ms`}>
+      <a href={`/${card.slug}/`}>
+        <span class="service-card-media"><img src={card.src} alt={card.alt} width="848" height="518" loading="lazy" /></span>
+        <span class="service-card-label"><Heading>{card.label}</Heading><Icon /></span>
+      </a>
+    </li>
+  ))}
+</ul>

@@ -1,0 +1,180 @@
+---
+import '@fontsource-variable/montserrat';
+import '@fontsource-variable/source-sans-3';
+import '../styles/global.css';
+import '../styles/pages.css';
+import Icon from '../components/Icon.astro';
+import { site, phone, text, email, social, serviceGroups, newPatientLinks, dentistSchema } from '../data/site';
+
+interface Props {
+  title: string;
+  description?: string;
+  path: string;
+  ogTitle?: string;
+  ogDescription?: string;
+  ogImage?: string;
+  breadcrumbs?: [string, string][];
+  schema?: object[];
+}
+const { title, description, path, ogTitle = title, ogDescription = description, ogImage = '/assets/patient-smile.webp', breadcrumbs = [], schema = [] } = Astro.props;
+const canonical = `${site}${path}`;
+const preview = 'https://oshkosh-smiles.pages.dev';
+const crumbSchema = breadcrumbs.length ? [{
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: [['Home', '/'], ...breadcrumbs].map(([name, href], i) => ({ '@type': 'ListItem', position: i + 1, name, item: `${site}${href}` }))
+}] : [];
+const graphs = [dentistSchema, ...crumbSchema, ...schema];
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    {description && <meta name="description" content={description} />}
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="canonical" href={canonical} />
+    <meta name="theme-color" content="#1B2F4E" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Oshkosh Smiles" />
+    <meta property="og:title" content={ogTitle} />
+    {ogDescription && <meta property="og:description" content={ogDescription} />}
+    <meta property="og:image" content={`${preview}${ogImage}`} />
+    <meta property="og:url" content={`${preview}${path}`} />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    {graphs.map(graph => <script type="application/ld+json" set:html={JSON.stringify(graph)} />)}
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip To Content</a>
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <span>1218 Witzel Avenue · Oshkosh, Wisconsin</span>
+        <a href={text.href}><Icon name="text" /> Prefer To Text? {text.label}</a>
+      </div>
+    </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="/" aria-label="Oshkosh Smiles home"><img src="/assets/logo.webp" width="800" height="197" alt="Oshkosh Smiles" /></a>
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="/about/">About</a>
+          <div class="nav-group">
+            <a href="/services/">Services</a>
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="menu-services" aria-label="Show services menu"><Icon name="chevron" /></button>
+            <div class="submenu submenu-wide" id="menu-services">
+              {serviceGroups.map(group => (
+                <div>
+                  <a class="submenu-title" href={`/${group.slug}/`}>{group.h1}</a>
+                  <ul>{group.cards.map(card => <li><a href={`/${card.slug}/`}>{card.label}</a></li>)}</ul>
+                </div>
+              ))}
+            </div>
+          </div>
+          <a href="/dental-smile-gallery/">Smile Gallery</a>
+          <div class="nav-group">
+            <a href="/new-patients/">New Patients</a>
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="menu-patients" aria-label="Show new patients menu"><Icon name="chevron" /></button>
+            <div class="submenu" id="menu-patients">
+              <ul>{newPatientLinks.map(([label, href]) => <li><a href={href}>{label}</a></li>)}</ul>
+            </div>
+          </div>
+          <a href="/contact/">Contact</a>
+        </nav>
+        <a class="button header-call" href={phone.href}><Icon name="phone" /> <span>{phone.label}</span></a>
+        <details class="mobile-menu">
+          <summary aria-label="Navigation menu"><Icon name="menu" /><span>Menu</span></summary>
+          <nav aria-label="Mobile navigation">
+            <a href="/about/">About</a>
+            <details class="mobile-sub">
+              <summary>Services <Icon name="chevron" /></summary>
+              <div>
+                <a href="/services/">All Services</a>
+                {serviceGroups.map(group => (
+                  <Fragment>
+                    <a class="mobile-sub-title" href={`/${group.slug}/`}>{group.h1}</a>
+                    {group.cards.map(card => <a href={`/${card.slug}/`}>{card.label}</a>)}
+                  </Fragment>
+                ))}
+              </div>
+            </details>
+            <a href="/dental-smile-gallery/">Smile Gallery</a>
+            <details class="mobile-sub">
+              <summary>New Patients <Icon name="chevron" /></summary>
+              <div>{newPatientLinks.map(([label, href]) => <a href={href}>{label}</a>)}</div>
+            </details>
+            <a href="/contact/">Contact</a>
+            <a href="/book-an-appointment/">Request An Appointment</a>
+            <a href={phone.href}>Call {phone.label}</a>
+            <a href={text.href}>Text The Office</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top"><a class="brand footer-brand" href="/" aria-label="Oshkosh Smiles home"><img src="/assets/logo.webp" alt="Oshkosh Smiles" width="800" height="197" loading="lazy" /></a><div class="footer-address"><address>1218 Witzel Avenue<br />Oshkosh, WI 54902</address><a href={phone.href}>{phone.label}</a></div><a href={`mailto:${email}`}>{email}</a></div>
+        <div class="footer-columns">
+          {serviceGroups.map(group => (
+            <nav aria-label={group.h1}>
+              <a class="footer-heading" href={`/${group.slug}/`}>{group.h1}</a>
+              {group.cards.map(card => <a href={`/${card.slug}/`}>{card.label}</a>)}
+            </nav>
+          ))}
+          <nav aria-label="Practice">
+            <a class="footer-heading" href="/about/">Our Practice</a>
+            <a href="/about/">About</a>
+            <a href="/services/">Services</a>
+            <a href="/dental-smile-gallery/">Smile Gallery</a>
+            <a href="/new-patients/">New Patients</a>
+            <a href="/download-forms/">Download Forms</a>
+            <a href="/financing-insurance/">Financing &amp; Insurance</a>
+            <a href="/book-an-appointment/">Book An Appointment</a>
+            <a href="/contact/">Contact</a>
+          </nav>
+        </div>
+        <div class="footer-links"><div>{social.map(([label, href]) => <a href={href} target="_blank" rel="noopener noreferrer">{label}</a>)}</div></div>
+        <div class="footer-bottom"><p>© {new Date().getFullYear()} Oshkosh Smiles. All Rights Reserved.</p><a href="/docs/Notice%20of%20Privacy%20Practices.pdf" target="_blank" rel="noopener noreferrer">Privacy Practices</a><p>Dental Marketing by <a href="https://alphadogdentalmarketing.com" target="_blank" rel="noopener noreferrer">Alpha Dog Dental</a></p></div>
+      </div>
+    </footer>
+    <nav class="mobile-contact" aria-label="Quick contact"><a href={phone.href}><Icon name="phone" /> Call {phone.label}</a><a href={text.href}><Icon name="text" /> Text Us</a></nav>
+    <script>
+      const menu = document.querySelector<HTMLDetailsElement>('.mobile-menu');
+      menu?.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { menu.open = false; }));
+      const groups = Array.from(document.querySelectorAll<HTMLElement>('.nav-group'));
+      const closeGroups = (except?: HTMLElement) => groups.forEach(group => { if (group !== except) { group.classList.remove('open'); group.querySelector('.nav-toggle')?.setAttribute('aria-expanded', 'false'); } });
+      groups.forEach(group => {
+        const toggle = group.querySelector<HTMLButtonElement>('.nav-toggle');
+        toggle?.addEventListener('click', () => { const open = group.classList.toggle('open'); toggle.setAttribute('aria-expanded', String(open)); closeGroups(group); });
+        group.addEventListener('focusout', e => { if (!(e.relatedTarget instanceof Node) || !group.contains(e.relatedTarget)) { group.classList.remove('open'); toggle?.setAttribute('aria-expanded', 'false'); } });
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key !== 'Escape') return;
+        if (menu?.open) { menu.open = false; menu.querySelector('summary')?.focus(); }
+        const open = groups.find(group => group.classList.contains('open') || group.matches(':focus-within'));
+        if (open) { open.querySelector<HTMLButtonElement>('.nav-toggle')?.focus(); closeGroups(); open.classList.add('dismissed'); open.addEventListener('mouseleave', () => open.classList.remove('dismissed'), { once: true }); open.addEventListener('focusout', () => open.classList.remove('dismissed'), { once: true }); }
+      });
+      document.addEventListener('click', e => {
+        if (menu?.open && e.target instanceof Node && !menu.contains(e.target)) menu.open = false;
+        if (e.target instanceof Node && !groups.some(group => group.contains(e.target as Node))) closeGroups();
+      });
+      const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+      const revealGroups = Array.from(document.querySelectorAll<HTMLElement>('[data-reveal]'));
+      let observer: IntersectionObserver | undefined;
+      const show = (el: HTMLElement) => { el.classList.remove('reveal-pending'); observer?.unobserve(el); };
+      const showAll = () => { revealGroups.forEach(show); observer?.disconnect(); };
+      try {
+        if (!reduced.matches && 'IntersectionObserver' in window) {
+          observer = new IntersectionObserver(entries => { entries.forEach(entry => { if (entry.isIntersecting) show(entry.target as HTMLElement); }); }, { threshold: 0.08 });
+          revealGroups.forEach(el => { if (el.getBoundingClientRect().top > window.innerHeight + 40) { observer?.observe(el); el.classList.add('reveal-pending'); } });
+          reduced.addEventListener('change', event => { if (event.matches) showAll(); });
+          document.addEventListener('focusin', e => { if (e.target instanceof HTMLElement) { const group = e.target.closest<HTMLElement>('[data-reveal]'); if (group) show(group); } });
+          document.querySelectorAll<HTMLAnchorElement>('a[href^="#"]').forEach(link => link.addEventListener('click', () => { const target = document.getElementById(link.hash.slice(1)); target?.querySelectorAll<HTMLElement>('[data-reveal]').forEach(show); if (target?.matches('[data-reveal]')) show(target); }));
+          window.addEventListener('beforeprint', showAll);
+        }
+      } catch { showAll(); }
+    </script>
+  </body>
+</html>

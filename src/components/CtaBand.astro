@@ -1,0 +1,17 @@
+---
+import Icon from './Icon.astro';
+import { phone, text } from '../data/site';
+---
+<section class="cta-section" aria-labelledby="cta-title">
+  <div class="container cta-panel" data-reveal="up">
+    <div>
+      <h2 id="cta-title">Schedule Your Visit.</h2>
+      <p>New patients are welcome. Call or text our Oshkosh office, or request an appointment online.</p>
+    </div>
+    <div class="cta-actions">
+      <a class="button button-light" href={phone.href}><Icon name="phone" /> Call {phone.label}</a>
+      <a class="cta-link" href={text.href}><Icon name="text" /> Or Text {text.label}</a>
+      <a class="cta-link" href="/book-an-appointment/">Request An Appointment Online <Icon /></a>
+    </div>
+  </div>
+</section>

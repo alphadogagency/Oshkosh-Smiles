@@ -1,0 +1,43 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import CtaBand from '../components/CtaBand.astro';
+import Video from '../components/Video.astro';
+import Icon from '../components/Icon.astro';
+import { phone } from '../data/site';
+const crumbs: [string, string][] = [['New Patients', '/new-patients/'], ['Financing & Insurance', '/financing-insurance/']];
+const description = 'For treatments not covered by insurance, we accept cash, check, credit or debit card at the time of service. When payment of the entire amount is made the same day as service, a 5% discount will be issued. This includes the use of MasterCard or Visa.';
+---
+<Base title="Financing & Insurance | Oshkosh Smiles" description={description} path="/financing-insurance/" breadcrumbs={crumbs}>
+  <PageHero title="Financing &amp; Insurance" breadcrumbs={crumbs} />
+  <section class="section-space" aria-labelledby="financing-title">
+    <div class="container split-intro">
+      <h2 id="financing-title">Financing &amp; Insurance</h2>
+      <div class="prose">
+        <p>For treatments not covered by insurance, we accept cash, check, credit or debit card at the time of service. When payment of the entire amount is made the same day as service, a 5% discount will be issued. This includes the use of MasterCard or Visa.</p>
+        <Video id="6r_wKAV30VY" title="Oshkosh Smiles dental payment options" />
+      </div>
+    </div>
+  </section>
+  <section class="carecredit-band" aria-labelledby="carecredit-title">
+    <div class="container carecredit-panel" data-reveal="up">
+      <div>
+        <h2 id="carecredit-title">CareCredit Financing</h2>
+        <p>If you need payment plan options, we offer CareCredit financing as a convenience to you. For more information on dental financing through CareCredit, click the button below.</p>
+        <a class="button" href="http://www.carecredit.com/doctor-locator/General-Dentistry-in-OSHKOSH-WI-54902/Hanneman-Dustrude-Dental/" target="_blank" rel="noopener noreferrer">Learn More about CareCredit <Icon /></a>
+      </div>
+      <img src="/assets/site/carecredit-logo.webp" alt="CareCredit" width="1024" height="223" loading="lazy" />
+    </div>
+  </section>
+  <section class="section-space" aria-labelledby="insurance-title">
+    <div class="container split-intro">
+      <h2 id="insurance-title">Dental Insurance</h2>
+      <div class="prose">
+        <p>Dental insurance has been helping people with their dental needs for many years. If you have dental insurance, our staff will file your claims for you electronically. We will estimate any deductibles or co-payments that you are responsible for and ask for payment of those at the time of service.</p>
+        <p>Unfortunately, if you have many complicated dental needs, your insurance won’t cover everything. However, the good news is, it will still help!</p>
+        <p>Many insurance plans will have lists of dental providers. However, by no means does that mean that you can only receive care and ultimately insurance reimbursement for that care, from the dentists on “the list”. Most dental plans have provisions for “out of network” reimbursement that are many times similar to “in network”. You’ll find that dental insurance plans are usually quite different from medical insurance plans. Please call our office at <a href={phone.href}>(920) 233-6001</a> for help in navigating the sometimes confusing waters of dental insurance. WE ARE HAPPY TO HELP!</p>
+      </div>
+    </div>
+  </section>
+  <CtaBand />
+</Base>

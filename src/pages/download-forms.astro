@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import CtaBand from '../components/CtaBand.astro';
+import Icon from '../components/Icon.astro';
+const crumbs: [string, string][] = [['New Patients', '/new-patients/'], ['Download Forms', '/download-forms/']];
+const forms = [
+  ['Adult Patient Information Form', '/docs/Oshkosh%20Smiles%20-%20Adult%20Patient%20Information%20Form.pdf'],
+  ['Child Patient Information Form', '/docs/Oshkosh%20Smiles%20-%20Child%20Patient%20Information%20Form.pdf'],
+  ['Patient Health History Form', '/docs/Oshkosh%20Smiles%20-%20Patient%20Health%20History.pdf'],
+  ['Notice of Privacy Practices', '/docs/Notice%20of%20Privacy%20Practices.pdf']
+];
+---
+<Base title="Download Forms | Oshkosh Smiles" description="Download Forms: Adult Patient Information Form, Child Patient Information Form, Patient Health History Form and Notice of Privacy Practices." path="/download-forms/" breadcrumbs={crumbs}>
+  <PageHero title="Download Forms" breadcrumbs={crumbs} />
+  <section class="section-space forms-band forms-band-solo" aria-labelledby="forms-title">
+    <div class="container forms-panel">
+      <h2 id="forms-title">Download Forms</h2>
+      <ul class="download-list">{forms.map(([name, href]) => <li><a href={href} target="_blank" rel="noopener noreferrer">{name}<span>PDF <Icon name="download" /></span></a></li>)}</ul>
+    </div>
+  </section>
+  <CtaBand />
+</Base>

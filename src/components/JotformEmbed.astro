@@ -1,0 +1,13 @@
+---
+interface Props { form: { id: string; title: string; height: number }; }
+const { form } = Astro.props;
+const frameId = `JotFormIFrame-${form.id}`;
+---
+<div class="form-frame">
+  <iframe id={frameId} title={form.title} src={`https://form.jotform.com/${form.id}`} style={`min-width:100%;max-width:100%;height:${form.height}px;border:none;`} scrolling="no"></iframe>
+  <noscript><p><a href={`https://form.jotform.com/${form.id}`} target="_blank" rel="noopener noreferrer">Open the form in a new tab</a></p></noscript>
+</div>
+<script is:inline src="https://cdn.jotfor.ms/s/umd/latest/for-form-embed-handler.js"></script>
+<script is:inline define:vars={{ frameId }}>
+  if (window.jotformEmbedHandler) window.jotformEmbedHandler(`iframe[id='${frameId}']`, 'https://form.jotform.com/');
+</script>

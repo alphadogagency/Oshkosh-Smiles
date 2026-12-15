@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import CtaBand from '../components/CtaBand.astro';
+import Icon from '../components/Icon.astro';
+import { serviceList, serviceGroups } from '../data/site';
+
+export function getStaticPaths() {
+  return serviceList.map(service => ({ params: { service: service.slug }, props: { service } }));
+}
+const { service } = Astro.props;
+const group = serviceGroups.find(g => g.slug === service.group)!;
+const crumbs: [string, string][] = [['Services', '/services/'], [group.h1, `/${group.slug}/`], [service.h1, `/${service.slug}/`]];
+const related = group.cards.filter(card => card.slug !== service.slug);
+---
+<Base title={service.title} description={service.description} path={`/${service.slug}/`} ogImage={service.image.src} breadcrumbs={crumbs}>
+  <PageHero title={service.h1} breadcrumbs={crumbs} />
+  <section class="section-space detail-section">
+    <div class="container detail-layout">
+      <article class="prose" set:html={service.html} />
+      <aside class="detail-aside">
+        <div class="detail-media" data-reveal="right"><img src={service.image.src} alt={service.image.alt} width={service.image.width} height={service.image.height} /></div>
+        <nav class="related" aria-labelledby="related-title" data-reveal="up">
+          <h2 id="related-title">More In {group.h1}</h2>
+          <ul>{related.map(card => <li><a href={`/${card.slug}/`}>{card.label} <Icon /></a></li>)}</ul>
+        </nav>
+      </aside>
+    </div>
+  </section>
+  <CtaBand />
+</Base>

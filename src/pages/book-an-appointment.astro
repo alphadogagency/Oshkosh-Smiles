@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import JotformEmbed from '../components/JotformEmbed.astro';
+import Icon from '../components/Icon.astro';
+import { phone, text, jotform } from '../data/site';
+const crumbs: [string, string][] = [['Book An Appointment', '/book-an-appointment/']];
+---
+<Base title="Book an Appointment | Oshkosh Smiles" description="Request an appointment with Oshkosh Smiles online, call (920) 233-6001 or text (920) 717-1625." path="/book-an-appointment/" breadcrumbs={crumbs}>
+  <PageHero title="Book an Appointment" breadcrumbs={crumbs} />
+  <section class="message-section message-first" aria-label="Appointment request">
+    <div class="container message-panel">
+      <div class="message-intro">
+        <h2>Prefer To Call Or Text?</h2>
+        <p><a class="button" href={phone.href}><Icon name="phone" /> Call {phone.label}</a></p>
+        <p><a class="text-option" href={text.href}>Or Text {text.label}</a></p>
+        <div class="hours-block">
+          <h3>Office Hours</h3>
+          <dl><div><dt>Monday–Thursday</dt><dd>7:30 AM–5 PM</dd></div><div><dt>First &amp; Third Friday</dt><dd>8 AM–Noon</dd></div></dl>
+        </div>
+      </div>
+      <JotformEmbed form={jotform.appointment} />
+    </div>
+  </section>
+</Base>

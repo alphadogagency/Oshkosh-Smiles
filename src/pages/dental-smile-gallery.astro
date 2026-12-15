@@ -1,0 +1,28 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import CtaBand from '../components/CtaBand.astro';
+import gallery from '../data/gallery.json';
+const crumbs: [string, string][] = [['Smile Gallery', '/dental-smile-gallery/']];
+const description = 'Before and after photos from Oshkosh Smiles: dental bonding, restorations, crowns, implants, porcelain veneers and more.';
+---
+<Base title="Dental Smile Gallery | Oshkosh Smiles" description={description} path="/dental-smile-gallery/" ogImage="/assets/site/dental-bonding-after.webp" breadcrumbs={crumbs}>
+  <PageHero title="Dental Smile Gallery" breadcrumbs={crumbs} />
+  <section class="section-space">
+    <div class="container">
+      <ul class="gallery-grid">
+        {gallery.map((item, i) => (
+          <li data-reveal="up" style={`transition-delay:${(i % 2) * 80}ms`}>
+            <div class="gallery-pair">
+              <figure><img src={item.before} alt={item.beforeAlt} width="600" height="452" loading={i < 2 ? 'eager' : 'lazy'} /><figcaption>Before</figcaption></figure>
+              <figure><img src={item.after} alt={item.afterAlt} width="600" height="452" loading={i < 2 ? 'eager' : 'lazy'} /><figcaption>After</figcaption></figure>
+            </div>
+            <h2>{item.title}</h2>
+            {item.note && <p>{item.note}</p>}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <CtaBand />
+</Base>

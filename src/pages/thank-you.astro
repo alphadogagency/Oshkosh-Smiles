@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import { phone } from '../data/site';
+---
+<Base title="Thank You | Oshkosh Smiles" path="/thank-you/">
+  <PageHero title="Thank You" />
+  <section class="section-space">
+    <div class="container prose">
+      <p class="lead">Your message is on its way to our office. We’ll be in touch soon.</p>
+      <p>Need us sooner? Call <a href={phone.href}>{phone.label}</a>.</p>
+      <p><a class="button" href="/">Back To Home <Icon /></a></p>
+    </div>
+  </section>
+</Base>

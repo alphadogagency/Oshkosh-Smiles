@@ -1,0 +1,155 @@
+{
+ "family-dentistry": {
+  "slug": "family-dentistry",
+  "title": "Family Dentistry | Oshkosh Smiles",
+  "description": "At Oshkosh Smiles in Oshkosh, our goal is to provide dental services of the highest quality. When you visit us, you’ll be treated as an individual with the ultimate goal of long term dental health and an attractive smile. Count on Oshkosh Smiles to be with…",
+  "h1": "Family Dentistry",
+  "intro": "<p>At Oshkosh Smiles in Oshkosh, our goal is to provide dental services of the highest quality. When you visit us, you’ll be treated as an individual with the ultimate goal of long term dental health and an attractive smile. Count on Oshkosh Smiles to be with you and your family every step of the way, providing a lifetime of good oral health!</p>\n<p>As a leading dental care provider in Oshkosh, we offer affordable, high-quality dental services – from routine teeth cleaning to complex oral procedures. Our reliable and caring team uses the latest technologies and techniques to deliver the services you need in a comfortable setting.</p><p>Oshkosh Smiles offers many different types of dental services for you and your family to have the full spectrum of pediatric dental and adult dental care at our office. We enjoy caring for the unique needs of children and teens, providing oral exams, digital x-rays, cleanings, fluoride treatments, gum disease prevention, sealants, and cavity repair. </p><p>Here’s some helpful information and video resources explaining the most common dental procedures we provide at Oshkosh Smiles.</p>",
+  "cards": [
+   {
+    "slug": "dental-fillings",
+    "src": "/assets/site/dental-fillings.webp",
+    "alt": "Dental Fillings",
+    "label": "Dental Fillings"
+   },
+   {
+    "slug": "dental-sealants",
+    "src": "/assets/site/dental-sealants.webp",
+    "alt": "Dental Sealants",
+    "label": "Dental Sealants"
+   },
+   {
+    "slug": "dental-implants",
+    "src": "/assets/site/dental-implants.webp",
+    "alt": "Dental Implants",
+    "label": "Dental Implants"
+   },
+   {
+    "slug": "dentures",
+    "src": "/assets/site/dentures.webp",
+    "alt": "Dentures",
+    "label": "Dentures"
+   },
+   {
+    "slug": "dental-bridge",
+    "src": "/assets/site/dental-bridge.webp",
+    "alt": "Dental Bridge",
+    "label": "Dental Bridges"
+   },
+   {
+    "slug": "dental-crowns",
+    "src": "/assets/site/dental-crowns.webp",
+    "alt": "Dental Crowns",
+    "label": "Dental Crowns"
+   },
+   {
+    "slug": "root-canal-procedures",
+    "src": "/assets/site/root-canal-procedures.webp",
+    "alt": "Root Canal Procedures",
+    "label": "Root Canals"
+   },
+   {
+    "slug": "gum-disease",
+    "src": "/assets/site/gum-disease.webp",
+    "alt": "Gum Disease",
+    "label": "Gum Disease Treatment"
+   },
+   {
+    "slug": "sleep-apnea-treatment",
+    "src": "/assets/site/sleep-apnea-treatment.webp",
+    "alt": "Sleep Apnea Treatment",
+    "label": "Sleep Apnea Treatment"
+   },
+   {
+    "slug": "snoring-treatment",
+    "src": "/assets/site/snoring-treatment.webp",
+    "alt": "Snoring Treatment",
+    "label": "Snoring Treatment"
+   }
+  ]
+ },
+ "cosmetic-dentistry": {
+  "slug": "cosmetic-dentistry",
+  "title": "Cosmetic Dentistry | Oshkosh Smiles",
+  "description": "Our dentists, Dr. Paul Leeman and Dr. Alexa Oppermann, are here to give you the smile that you have always wanted. Every cosmetic dentistry patient starts with an oral exam to assess the health of your teeth and gums, and the mechanics of your bite.",
+  "h1": "Cosmetic Dentistry",
+  "intro": "<p>Our dentists, Dr. Paul Leeman and Dr. Alexa Oppermann, are here to give you the smile that you have always wanted.</p>\n<p>Every cosmetic dentistry patient starts with an oral exam to assess the health of your teeth and gums, and the mechanics of your bite. We will go over your exam results, working with you to develop a treatment plan based on your unique needs.</p>\n<p>We invite you to review our cosmetic procedures section of our website, which includes videos and educational resources on several dental treatments, including:</p>",
+  "cards": [
+   {
+    "slug": "smile-makeover",
+    "src": "/assets/site/smile-makeover.webp",
+    "alt": "Smile Makeover",
+    "label": "Smile Makeover"
+   },
+   {
+    "slug": "dental-bonding",
+    "src": "/assets/site/dental-bonding.webp",
+    "alt": "Dental Bonding",
+    "label": "Dental Bonding"
+   },
+   {
+    "slug": "professional-teeth-whitening",
+    "src": "/assets/site/professional-teeth-whitening.webp",
+    "alt": "Professional Teeth Whitening",
+    "label": "Teeth Whitening"
+   },
+   {
+    "slug": "porcelain-veneers",
+    "src": "/assets/site/porcelain-veneers.webp",
+    "alt": "Porcelain Veneers",
+    "label": "Porcelain Veneers"
+   },
+   {
+    "slug": "dental-inlays",
+    "src": "/assets/site/dental-inlays.webp",
+    "alt": "Dental Inlays",
+    "label": "Dental Inlays"
+   },
+   {
+    "slug": "tooth-discoloration-treatment",
+    "src": "/assets/site/tooth-discoloration-treatment.webp",
+    "alt": "Tooth Discoloration Treatment",
+    "label": "Tooth Discoloration Treatment"
+   }
+  ]
+ },
+ "patient-comfort": {
+  "slug": "patient-comfort",
+  "title": "Patient Comfort | Oshkosh Smiles",
+  "description": "Our highly skilled dentists, Dr. Paul Leeman and Dr. Alexa Oppermann, will perform the work just the way you want it, taking into consideration your concerns. Our goal is to provide you the highest quality care in a way that is the most safe and comfortable to you.",
+  "h1": "Patient Comfort",
+  "intro": "<p>Our highly skilled dentists, Dr. Paul Leeman and Dr. Alexa Oppermann, will perform the work just the way you want it, taking into consideration your concerns. Our goal is to provide you the highest quality care in a way that is the most safe and comfortable to you.</p>\n<p>Oshkosh Smiles provides several options to overcome anxiety and get on the right path to comfortable dentistry, including:</p>",
+  "cards": [
+   {
+    "slug": "sedation-dentistry",
+    "src": "/assets/site/sedation-dentistry.webp",
+    "alt": "Sedation Dentistry",
+    "label": "Sedation Dentistry"
+   },
+   {
+    "slug": "diagnodent-cavity-detection",
+    "src": "/assets/site/diagnodent-cavity-detection.webp",
+    "alt": "DIAGNOdent Cavity Detection",
+    "label": "DIAGNOdent Cavity Detection"
+   },
+   {
+    "slug": "wand-sta-system",
+    "src": "/assets/site/wand-sta-system.webp",
+    "alt": "Wand/STA System",
+    "label": "The Wand"
+   },
+   {
+    "slug": "dental-decay-detection",
+    "src": "/assets/site/dental-decay-detection.webp",
+    "alt": "Dental Decay Detection",
+    "label": "Dental Decay Detection"
+   },
+   {
+    "slug": "dental-air-abrasion",
+    "src": "/assets/site/dental-air-abrasion.webp",
+    "alt": "Dental Air Abrasion",
+    "label": "Dental Air Abrasion"
+   }
+  ]
+ }
+}
