@@ -318,3 +318,33 @@ section[id] { scroll-margin-top: 110px; }
   .location-card > div { padding: 24px; }
   .location-section { padding-bottom: 64px; }
 }
+
+/* Town pages */
+.town-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin-top: 26px; }
+.prose .town-actions + h2 { margin-top: 56px; }
+.prose .town-care + .text-link { margin-top: 8px; }
+.prose .town-care { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 28px; border-top: 1px solid var(--carolina); }
+.prose .town-care li { margin: 0; border-bottom: 1px solid var(--carolina); }
+.prose .town-care a:not(.button) { display: flex; align-items: center; min-height: 52px; text-decoration: none; }
+.prose .town-care a:hover { text-decoration: underline; }
+.faq-list { border-top: 1px solid var(--carolina); }
+.faq-list details { border-bottom: 1px solid var(--carolina); }
+.faq-list summary { display: flex; align-items: center; justify-content: space-between; gap: 18px; min-height: 64px; padding: 14px 0; cursor: pointer; list-style: none; font-family: var(--heading-font); font-weight: 700; font-size: 18px; letter-spacing: -.02em; color: var(--navy); }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary svg { width: 18px; flex: none; color: var(--sage-rule); transition: transform .25s var(--ease); }
+.faq-list details[open] summary svg { transform: rotate(180deg); }
+.faq-list details p { margin: 0; padding: 0 0 20px; max-width: 62ch; }
+.town-facts { padding-bottom: 26px; }
+.town-facts dl { margin: 8px 0 18px; }
+.town-facts dl > div { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 14px; padding: 12px 0; border-top: 1px solid var(--sage-rule); font-size: 16px; }
+.town-facts dt { font-weight: 600; color: var(--navy); }
+.town-facts dd { margin: 0; color: var(--charcoal); white-space: normal; text-align: left; font-weight: 400; }
+.town-facts dd a { display: inline; min-height: 0; padding: 0; font-size: inherit; font-weight: 400; text-decoration: underline; text-decoration-thickness: 1px; }
+.town-facts .text-link { display: inline-flex; justify-content: flex-start; min-height: 44px; padding: 0; font-size: 16px; }
+@media (max-width: 600px) {
+  .detail-layout { align-items: stretch; }
+  .town-facts dl > div { grid-template-columns: 88px minmax(0, 1fr); }
+  .detail-layout > *, .detail-layout .related { min-width: 0; max-width: 100%; }
+  .prose .town-care { grid-template-columns: 1fr; }
+  .faq-list summary { font-size: 17px; }
+}

@@ -4,6 +4,7 @@ import '@fontsource-variable/source-sans-3';
 import '../styles/global.css';
 import '../styles/pages.css';
 import Icon from '../components/Icon.astro';
+import { towns } from '../data/towns';
 import { site, phone, text, email, social, serviceGroups, newPatientLinks, dentistSchema } from '../data/site';
 
 interface Props {
@@ -133,6 +134,7 @@ const graphs = [dentistSchema, ...crumbSchema, ...schema];
             <a href="/financing-insurance/">Financing &amp; Insurance</a>
             <a href="/book-an-appointment/">Book An Appointment</a>
             <a href="/contact/">Contact</a>
+            {towns.map(town => <a href={`/${town.slug}/`}>Dentist Near {town.name}</a>)}
           </nav>
         </div>
         <div class="footer-links"><div>{social.map(([label, href]) => <a href={href} target="_blank" rel="noopener noreferrer">{label}</a>)}</div></div>
