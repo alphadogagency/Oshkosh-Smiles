@@ -112,34 +112,6 @@
   }
  },
  {
-  "slug": "sleep-apnea-treatment",
-  "group": "family-dentistry",
-  "title": "Sleep Apnea Treatment | Oshkosh Smiles",
-  "description": "According to the American Academy of Dental Sleep Medicine, approximately 25 million adults in the United States have obstructive sleep apnea (OSA), which can cause them to stop breathing hundreds of times a night for anywhere from a few seconds to more than a minute! Sadly, many of these people…",
-  "h1": "Sleep Apnea Treatment",
-  "html": "<p>According to the American Academy of Dental Sleep Medicine, approximately 25 million adults in the United States have obstructive sleep apnea (OSA), which can cause them to stop breathing hundreds of times a night for anywhere from a few seconds to more than a minute! Sadly, many of these people do not seek sleep apnea treatment.</p><p>Often, sleep apnea sufferers realize the extent to which they were affected by this disorder only after they finally get a good night’s sleep. If you or a loved one is suffering from sleep apnea, we can help you find relief.</p><h3>Treatment Options</h3><p>Obstructive sleep apnea is caused when the tongue and soft palate collapse onto the back of the throat during sleep, blocking the upper airway. The traditional treatment for obstructive sleep apnea is CPAP therapy. Patients can find the treatment to be uncomfortable and cumbersome.</p><p>An alternative that is quiet and less obtrusive is oral appliance therapy. Research from the American Academy of Dental Sleep Medicine shows that oral appliance therapy is an effective treatment option for snoring and obstructive sleep apnea. Oral appliances support your jaw in a forward position to help maintain an open upper airway. Oral appliance therapy is covered by many medical insurance plans.</p>",
-  "image": {
-   "src": "/assets/site/sleep-apnea-treatment.webp",
-   "alt": "Sleep Apnea Treatment",
-   "width": 848,
-   "height": 518
-  }
- },
- {
-  "slug": "snoring-treatment",
-  "group": "family-dentistry",
-  "title": "Snoring Treatment | Oshkosh Smiles",
-  "description": "According to the American Academy of Dental Sleep Medicine, one of the most common sleep problems is snoring. Loud and frequent snoring is a common sign of obstructive sleep apnea, which we treat with oral appliance therapy. Before you come into our care, you need to see a doctor for an…",
-  "h1": "Snoring Treatment",
-  "html": "<p>According to the American Academy of Dental Sleep Medicine, one of the most common sleep problems is snoring. Loud and frequent snoring is a common sign of obstructive sleep apnea, which we treat with oral appliance therapy.</p><p>Before you come into our care, you need to see a doctor for an evaluation to determine if your snoring is a sign that you have obstructive sleep apnea. Your experience with your doctor may involve an overnight sleep study at a sleep center or an at-home sleep apnea test. After reviewing the results of your sleep study, your doctor will be able to make a diagnosis.</p><p>If you and your doctor decide that oral appliance therapy is the best treatment option, you will receive a referral to receive a custom-made oral appliance.</p><h2>Snoring Treatment at Oshkosh Smiles</h2><p>Oral appliance therapy is a non-invasive snoring treatment that works well for active adults. Our patients like oral appliance therapy because it is:</p><ul><li>Worn while sleeping</li><li>Customized for comfort</li><li>Easy to wear and clean</li><li>Portable</li></ul><p>At your first visit, we will talk with you about the benefits of treatment, potential side effects, and the cost of therapy. After your oral appliance is created, follow-up visits will be needed to ensure the optimal fit. Effective oral appliances are always custom fit and adjusted over time to ensure maximum effectiveness.</p><p>We also believe in annual assessments. These routine visits are an important part of your long-term snoring treatment success.</p>",
-  "image": {
-   "src": "/assets/site/snoring-treatment.webp",
-   "alt": "Snoring Treatment",
-   "width": 848,
-   "height": 518
-  }
- },
- {
   "slug": "smile-makeover",
   "group": "cosmetic-dentistry",
   "title": "Smile Makeover | Oshkosh Smiles",
@@ -238,34 +210,6 @@
   }
  },
  {
-  "slug": "diagnodent-cavity-detection",
-  "group": "patient-comfort",
-  "title": "DIAGNOdent Cavity Detection | Oshkosh Smiles",
-  "description": "What's hidden on your teeth? While 80% of tooth decay occurs on the surface of the tooth, they can remain undetected using conventional procedures and instruments. DIAGNOdent is a simple, fast, and painless diagnostic tool that aids in early cavity detection. Since even the smallest spot of decay can threaten the integrity…",
-  "h1": "DIAGNOdent Cavity Detection",
-  "html": "<h3>What’s hidden on your teeth?</h3>\nWhile 80% of tooth decay occurs on the surface of the tooth, they can remain undetected using conventional procedures and instruments.\nDIAGNOdent is a simple, fast, and painless diagnostic tool that aids in early cavity detection.\nSince even the smallest spot of decay can threaten the integrity of the entire tooth, finding and filling cavities is the key to preventing further problems of all kinds. DIAGNOdent laser, one of the industry’s best most accurate caries detection aids, allows us to detect areas of decay sooner and with more precision. The result is we are able to help you protect and preserve your teeth and smile!\nEarly cavity detection means that fillings are simpler, shallower and that filling procedures are less invasive, which preserves more of the tooth structure.\n<h3>How it Works</h3>\nThe DIAGNOdent laser is completely harmless to your mouth tissue and doesn’t require protective eyewear. It quickly measures fluorescence within the tooth structure. A healthy tooth structure exhibits little or no fluorescence, resulting in low scale readings on the display. A tooth that has decay will exhibit fluorescence, proportionate to the degree of decay, resulting in elevated readings on the display. The procedure is quick, pain-free and has no additional fees for its use.\n<h3>Benefits</h3>\n<ul>\n<li>Is conservative by avoiding exploratory excavation of suspect teeth.</li>\n<li>Calibrates to your teeth by scanning one of your cleaned surface areas</li>\n<li>Extremely accurate diagnostic aid; proven to be over 90% accurate.</li>\n<li>No scratching probe: simple, fast and painless examination.</li>\n<li>Accurate visual representation</li>\n<li>Findings assisted by visual and acoustic signals</li>\n<li>No x-ray exposure!</li>\n<li>Teeth are scanned within minutes</li>\n<li>Flexible and mobile unit (battery operated)</li>\n</ul>",
-  "image": {
-   "src": "/assets/site/diagnodent-cavity-detection.webp",
-   "alt": "DIAGNOdent Cavity Detection",
-   "width": 848,
-   "height": 518
-  }
- },
- {
-  "slug": "wand-sta-system",
-  "group": "patient-comfort",
-  "title": "Wand/STA System | Oshkosh Smiles",
-  "description": "Painless Anesthetic Delivery. The mere sight of a dental syringe and the thought of having an injection by the dentist can easily make most patients wish they were someplace else. The source of discomfort for most injections, however, isn’t the needle, it’s the pressure created by the flow of dental anesthetic into…",
-  "h1": "Wand/STA System",
-  "html": "<h3>Painless Anesthetic Delivery</h3><p>The mere sight of a dental syringe and the thought of having an injection by the dentist can easily make most patients wish they were someplace else.</p><p>The source of discomfort for most injections, however, isn’t the needle, it’s the pressure created by the flow of dental anesthetic into your tissue. But a new computer controlled injection system called The Wand (also known as CompuDent) can greatly relieve this discomfort.</p><h3>Computer Controlled Novocain Delivery System</h3><p>The anesthetic is delivered at a constant pressure and volume that’s typically below the threshold of pain, which allows for virtually painless injections.</p><h3>Benefits of The Wand are:</h3><ul><li>No more standard syringe injections</li><li>Non-threatening appearance</li><li>Research shows it minimizes anxiety</li><li>Comfortable &amp; Effective</li></ul>",
-  "image": {
-   "src": "/assets/site/wand-sta-system.webp",
-   "alt": "Wand/STA System",
-   "width": 848,
-   "height": 518
-  }
- },
- {
   "slug": "dental-decay-detection",
   "group": "patient-comfort",
   "title": "Dental Decay Detection | Oshkosh Smiles",
@@ -275,20 +219,6 @@
   "image": {
    "src": "/assets/site/dental-decay-detection.webp",
    "alt": "Dental Decay Detection",
-   "width": 848,
-   "height": 518
-  }
- },
- {
-  "slug": "dental-air-abrasion",
-  "group": "patient-comfort",
-  "title": "Dental Air Abrasion | Oshkosh Smiles",
-  "description": "Many times, small areas of decay can be treated without anesthesia using dental air abrasion. An air abrasion system works great on small cavities that will be filled with non-metallic materials. It is also used on cracks and discolored teeth, to prepare teeth for bonding procedures or cosmetic surgery. At…",
-  "h1": "Dental Air Abrasion",
-  "html": "<p>Many times, small areas of decay can be treated without anesthesia using dental air abrasion. An air abrasion system works great on small cavities that will be filled with non-metallic materials. It is also used on cracks and discolored teeth, to prepare teeth for bonding procedures or cosmetic surgery. At times, our dental doctors will use air abrasion to remove stains and spots or repair old fillings, sealants, crowns or a dental bridge.</p><p>A hand piece the blows a powerful air stream of tiny oxide particles, which bounce off the tooth and blast the decay away. Our dentists gently control air pressure, flow rate, and nozzle diameter to produce the amount of precision of abrasion needed. So fine and accurate, it gives our dentists the ability to target precisely so more of the natural tooth is left untouched.</p><p><strong>Restorations without needles or drills. We take pride in providing pain-free dentistry!</strong></p><p>Our dental air abrasion units make little noise, and generates no pressure or vibration. The precautions needed are protective eye wear and the use of a rubber dam or protective resin applied to nearby teeth and gums to protect areas of the mouth that aren’t being treated. We believe this technique is ideal for children or those who are sensitive to dental discomfort.</p><p>Is air abrasion a suitable tool for all decay? Unfortunately, no. Deep decay still requires more conventional treatments. We use air abrasion for sealing the pits and fissures on the biting surfaces of teeth.</p>",
-  "image": {
-   "src": "/assets/site/dental-air-abrasion.webp",
-   "alt": "Dental Air Abrasion",
    "width": 848,
    "height": 518
   }

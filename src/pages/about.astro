@@ -4,11 +4,6 @@ import PageHero from '../components/PageHero.astro';
 import CtaBand from '../components/CtaBand.astro';
 const crumbs: [string, string][] = [['About', '/about/']];
 const description = 'Meet the Oshkosh Smiles dentists. Dr. Paul Leeman joined the Oshkosh Smiles practice in 2018 and has enjoyed growing with the team and this community. Dr. Alexa Oppermann completed her Doctorate of Dental Surgery (DDS) at Marquette University in 2026.';
-const team = [
-  { name: 'Sarah', role: '', src: '/assets/site/sarah.webp', alt: 'Sarah, Dental Hygienist', bio: 'Sarah has been a Registered Dental Hygienist at our office since 2014. Sarah has had a passion for dentistry ever since she was a little girl. When she is not in the office, she enjoys spending time with her husband, Mike and their German Shepherd named Stella. Sarah also loves the outdoors and her hobbies include soaking up the sun, golfing and four-wheeling.' },
-  { name: 'Carla', role: '', src: '/assets/site/carla.webp', alt: 'Carla, Dental Hygienist', bio: '' },
-  { name: 'Sue', role: 'Dental Hygienist', src: '/assets/site/sue.webp', alt: 'Sue, Dental Hygienist', bio: 'Sue is a Registered Dental Hygienist, a graduate of NWTC and she is an active member of the American Dental Hygienist Association. Sue has been with our office for many years and provides the best possible care to her patients. When not at work, Sue enjoys working in her garden and kayaking.' }
-];
 ---
 <Base title="About Oshkosh Smiles | Oshkosh Smiles" description={description} path="/about/" ogImage="/assets/dr-paul-leeman-outdoor.webp" breadcrumbs={crumbs}>
   <PageHero title="About Oshkosh Smiles" breadcrumbs={crumbs} />
@@ -35,21 +30,6 @@ const team = [
           <p>When she is not in the practice, Dr. Oppermann enjoys reading, trying new restaurants, enjoying a homemade latte and being outdoors, usually spending time at the lake with her family and friends or out on walks with her dog, Prada. She is happy to be part of the warm and welcoming family environment at Oshkosh Smiles and looks forward to serving her patients there for years to come!</p>
         </div>
       </article>
-    </div>
-  </section>
-  <section class="team-section" aria-labelledby="team-title">
-    <div class="container team-panel">
-      <h2 id="team-title">Our Dental Hygienists</h2>
-      <ul class="team-grid">
-        {team.map((person, i) => (
-          <li data-reveal="up" style={`transition-delay:${i * 80}ms`}>
-            <img src={person.src} alt={person.alt} width="512" height="512" loading="lazy" />
-            <h3>{person.name}</h3>
-            {person.role && <p class="role">{person.role}</p>}
-            {person.bio && <p>{person.bio}</p>}
-          </li>
-        ))}
-      </ul>
     </div>
   </section>
   <CtaBand />

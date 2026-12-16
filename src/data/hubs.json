@@ -53,18 +53,6 @@
     "src": "/assets/site/gum-disease.webp",
     "alt": "Gum Disease",
     "label": "Gum Disease Treatment"
-   },
-   {
-    "slug": "sleep-apnea-treatment",
-    "src": "/assets/site/sleep-apnea-treatment.webp",
-    "alt": "Sleep Apnea Treatment",
-    "label": "Sleep Apnea Treatment"
-   },
-   {
-    "slug": "snoring-treatment",
-    "src": "/assets/site/snoring-treatment.webp",
-    "alt": "Snoring Treatment",
-    "label": "Snoring Treatment"
    }
   ]
  },
@@ -127,28 +115,10 @@
     "label": "Sedation Dentistry"
    },
    {
-    "slug": "diagnodent-cavity-detection",
-    "src": "/assets/site/diagnodent-cavity-detection.webp",
-    "alt": "DIAGNOdent Cavity Detection",
-    "label": "DIAGNOdent Cavity Detection"
-   },
-   {
-    "slug": "wand-sta-system",
-    "src": "/assets/site/wand-sta-system.webp",
-    "alt": "Wand/STA System",
-    "label": "The Wand"
-   },
-   {
     "slug": "dental-decay-detection",
     "src": "/assets/site/dental-decay-detection.webp",
     "alt": "Dental Decay Detection",
     "label": "Dental Decay Detection"
-   },
-   {
-    "slug": "dental-air-abrasion",
-    "src": "/assets/site/dental-air-abrasion.webp",
-    "alt": "Dental Air Abrasion",
-    "label": "Dental Air Abrasion"
    }
   ]
  }
