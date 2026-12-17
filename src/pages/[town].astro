@@ -20,7 +20,7 @@ const faqs: [string, string][] = [
   [`Are You Accepting New Patients From ${town.name}?`, `Yes. New patients are welcome. Call ${phone.label}, text ${text.label} or request an appointment online.`],
   ['What Are Your Office Hours?', 'Monday through Thursday, 7:30 AM to 5 PM, and the first and third Friday of each month, 8 AM to noon.'],
   ['Do You Accept My Dental Insurance?', 'We are in network with Delta Dental, UnitedHealthcare and MetLife. If you have dental insurance, our staff will file your claims for you electronically. Please call our office with questions about your plan.'],
-  ['What Payment Options Do You Offer?', 'We accept cash, check, credit or debit card at the time of service. When payment of the entire amount is made the same day as service, a 5% discount will be issued. CareCredit financing is also available.']
+  ['What Payment Options Do You Offer?', 'Payment is generally due at the time of service, and we have a few different financing options available, including CareCredit.']
 ];
 const schema = [
   { '@context': 'https://schema.org', '@type': 'Dentist', '@id': dentistSchema['@id'], areaServed: [{ '@type': 'City', name: `${town.name}, WI` }, { '@type': 'City', name: 'Oshkosh, WI' }] },
